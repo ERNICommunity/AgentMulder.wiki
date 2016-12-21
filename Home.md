@@ -3,9 +3,11 @@
 Welcome to ERNI Community's fork of the recently abandoned ReSharper plugin Agent Mulder, where we will attempt to bring this useful and popular extensions back from the dead.
 
 Current project status:
-* active
-* fork created
+* Active
+* Fork created
 * ReSharper 2016.2 support ready to merge
 * ReSharper 2016.3 under construction
 
 You can find more detailed information about our progress on the [[Status page|status]].
+
+You can find compilation and debugging instructions [[on a separate page|Compilation and debugging]].
