@@ -5,7 +5,7 @@ Welcome to ERNI Community's fork of the recently abandoned ReSharper plugin Agen
 Current project status:
 * Active
 * Fork created
-* ReSharper 2016.2 support ready to merge
+* ReSharper 2016.2 support merged into develop
 * ReSharper 2016.3 under construction
 
 You can find more detailed information about our progress on the [[Status page|status]].
