@@ -9,7 +9,6 @@ On the technical front, we already managed to put in some work:
 * Support for ReSharper 2016.3: branch [Wave_7.0](https://github.com/ERNICommunity/AgentMulder/tree/feature/Wave_7.0)
  * ReSharper 2016.3 SDK seems to have broken unit tests
  * Issue has been reported to JetBrains: [RSRP-462277](https://youtrack.jetbrains.com/issue/RSRP-462277#tab=Comments)
- * Workaround has been created and is pending review ([branch](https://github.com/ERNICommunity/AgentMulder/tree/feature/FixWave7Tests))
  * Apart from unit tests, everything seems to be checking out
  * Pending code review
 * Support for ASP.NET Core DI container: branch [AspNetCoreSupport](https://github.com/ERNICommunity/AgentMulder/tree/feature/AspNetCoreSupport)
