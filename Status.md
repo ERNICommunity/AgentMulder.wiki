@@ -11,8 +11,8 @@ On the technical front, we already managed to put in some work:
  * Issue has been reported to JetBrains: [RSRP-462277](https://youtrack.jetbrains.com/issue/RSRP-462277#tab=Comments)
  * Apart from unit tests, everything seems to be checking out
  * Pending code review
-* Support for ASP.NET Core DI container: branch [AspNetCoreSupport](https://github.com/ERNICommunity/AgentMulder/tree/feature/AspNetCore)
+* Support for ASP.NET Core DI container: branch [AspNetCore](https://github.com/ERNICommunity/AgentMulder/tree/feature/AspNetCore)
  * Adds support for the new DI container included in the ASP.NET Core
  * Support for AddSingleton, AddTransient, AddScoped, and AddMvc registrations
- * Unit tests need to be created
- * Should be merged after R# 2016.3(.1) is sorted out
+ * Unit tests created (but still broken as of 2016.3.1)
+ * Pending code review and merge into [Wave_7.0](https://github.com/ERNICommunity/AgentMulder/tree/feature/Wave_7.0)
