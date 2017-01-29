@@ -13,7 +13,7 @@ On the technical front, we already managed to put in some work:
  * Merged
 * Support for ASP.NET Core DI container: branch [AspNetCore](https://github.com/ERNICommunity/AgentMulder/tree/feature/AspNetCore)
  * Adds support for the new DI container included in the ASP.NET Core
- * Support for AddSingleton, AddTransient, AddScoped, and AddMvc registrations
+ * Support for AddSingleton, AddTransient, AddScoped, AddMvc and AddDbContext registrations
  * Unit tests created (but still broken as of 2016.3.2)
  * Merged
 * Pending final coordination with the original author and publication into the plugin repository
