@@ -6,7 +6,7 @@ Current project status:
 * Active
 * Fork created
 * ReSharper 2016.2 support merged into develop
-* ReSharper 2016.3 under construction
+* ReSharper 2016.3 support merged into develop
 
 You can find more detailed information about our progress on the [[Status page|status]].
 
