@@ -7,6 +7,7 @@ Current project status:
 * Fork created
 * ReSharper 2016.2 support merged into develop
 * ReSharper 2016.3 support merged into develop
+* ReSharper 2017.1 support merged into develop and released to ReSharper Gallery
 
 You can find more detailed information about our progress on the [[Status page|status]].
 
